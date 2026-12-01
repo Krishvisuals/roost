@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "date": "2026-12-01",
+  "url": "https://app.gumroad.com/library",
+  "notes": [
+    "100 text animations (was 54): bounces, decode, 3D depth, typewriter, masks and more, now sorted into style groups",
+    "Every animation can play In, Out or both, from any side",
+    "New: 18 stackable 3D card moves (flip, swing, fold, cube, coin flip...) and 3D camera tools",
+    "33 transitions (was 21)",
+    "Beat Sync: metronome, snap layers to the next beat, cut between layers on the beat",
+    "60+ time-saving tools: align & fit, split text, social versions, project health, Ctrl+K search, brand colours, my presets",
+    "Templates: pricing badge, chat bubbles and stack titles fixed; template groups and search",
+    "Fixes: auto-transcribe undo error, Tilt transitions buffer error, recent list per tab"
+  ],
+  "critical": false
+}
